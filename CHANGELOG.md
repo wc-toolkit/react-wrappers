@@ -1,5 +1,11 @@
 # @wc-toolkit/react-wrappers
 
+## 1.2.14
+
+### Patch Changes
+
+- a0ec6d7: Move `@wc-toolkit/cem-generator` from `dependencies` to an optional peer dependency (`^1.0.0`). The generator plugin only uses the generator's types, so projects now use their own generator instead of a second, older copy.
+
 ## 1.2.13
 
 ### Patch Changes
